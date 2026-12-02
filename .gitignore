@@ -36,3 +36,15 @@ venv/
 .vscode/
 
 _drive_downloads_manual/
+
+# Testes, versoes intermediarias e rascunhos locais
+src/teste_*.py
+src/testar_titulo_sku_ml.py
+src/publicar_8.py
+src/publicar_direto*.py
+src/publicar_subprocess*.py
+src/run_publish.py
+src/run_worker.py
+src/fix_main.py
+src/hermes_bridg.py
+src/SKILL.md
