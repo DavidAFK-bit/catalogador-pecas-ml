@@ -1,0 +1,38 @@
+﻿# Credenciais, tokens e configuracoes locais
+.env
+*.env
+*.bin
+*oauth_token*.json
+drive_config.json
+config.json
+drive_processados.json
+
+# Pastas operacionais, downloads e logs
+_drive_downloads/
+backup-*/
+backups_*/
+estado_lotes/
+logs_*/
+resultados/
+revisao_pendencias/
+
+# Backups de codigo e arquivos temporarios
+*.bak
+*.bak-*
+*backup*
+image_base64.txt
+dossie_visualizacao.txt
+erro_publicacao_ml.json
+resumo_final_lote.txt
+resumo_lote.json
+nul
+
+# Ambiente Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.vscode/
+
+_drive_downloads_manual/
